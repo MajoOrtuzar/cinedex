@@ -1,0 +1,91 @@
+html, body {
+  margin: 0;
+  height: 100%;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+
+  min-height: 100vh;
+}
+
+header {
+  grid-area: header;
+  background-color: rgb(39, 34, 28);
+  padding: 20px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: rgb(151, 137, 119);
+  padding: 20px;
+}
+
+main {
+  grid-area: main;
+  background-color: rgb(85, 77, 68);
+  padding: 20px;
+}
+
+footer {
+  grid-area: footer;
+  background-color: rgb(39, 34, 29);
+}
+
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/*cards*/
+
+.movie-card {
+  background: #1c1c1c;
+  border-radius: 10px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 10px;
+}
+
+.movie-info h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.showtimes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.showtimes span {
+  background: #333;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
