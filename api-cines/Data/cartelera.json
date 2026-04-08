@@ -1,0 +1,30 @@
+{
+  "cines": [
+    {
+      "id": 1,
+      "nombre": "Cinemark Alto Las Condes",
+      "comuna": "Las Condes",
+      "peliculas": [
+        {
+          "titulo": "Dune 2",
+          "horarios": ["13:00", "16:30", "20:00"]
+        },
+        {
+          "titulo": "Godzilla x Kong",
+          "horarios": ["14:00", "18:00", "21:00"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Cinépolis La Reina",
+      "comuna": "La Reina",
+      "peliculas": [
+        {
+          "titulo": "Kung Fu Panda 4",
+          "horarios": ["12:00", "15:00", "19:00"]
+        }
+      ]
+    }
+  ]
+}
